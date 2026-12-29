@@ -1,0 +1,8 @@
+streamlit
+google-genai
+librosa
+soundfile
+matplotlib
+numpy
+requests
+python-dotenv
